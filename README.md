@@ -1,1 +1,2 @@
-this is my file 
+this repository is used for linux & python
+ 
